@@ -1197,3 +1197,7 @@ body * {
 .array .add-remove .remove {
   background: red;
 }
+
+.array input {
+  margin-top: 8px;
+}
